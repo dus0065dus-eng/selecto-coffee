@@ -1,0 +1,90 @@
+@charset "utf-8";
+
+
+
+body { font-size: 100%; line-height: 1.5; color: #000; font-family: "GmarketSans" , sans-serif; }
+
+.inner {  max-width: 1600px; margin: 0 auto;}
+#wrap { overflow: hidden;}
+
+#header .inner {  display: flex; justify-content: space-between; padding: 30px 0 25px;}
+
+
+#header .gnb { display: flex; font-size: 18px;  }
+#header .gnb>li { padding: 10px 50px 0; position: relative; height: 47px; }
+#header .gnb>li:hover .depth2 { display: block; }
+#header .gnb li:hover { color: #ff4713; }
+
+#header .gnb li .depth2 {display: none; position: absolute; left: 50%; transform: translateX(-50%);  top: 47px; background: #ff4713; color: #fff;  font-size: 16px; width: 180px; padding: 20px 0; text-align: center; border-radius: 8px; line-height: 1.8; }
+#header .gnb li .depth2 li:hover a { color:#ffff00; }
+
+
+
+
+#header button { border: none; background:#ff4713 ; color: #fff; width: 120px; height: 40px;   border-radius: 50px;  font-weight: 600;  cursor: pointer;}
+
+#main .main_benner { height: 800px; }
+#main .main_benner img { height: 100%; }
+#main .main_benner h2 { display: none;}
+
+
+#main section h2  { font-size: 48px; margin-bottom: 10px; }
+#main section h2::before {display: block; content: "SELECTO" ; color: #ff4713; font-size: 12px;}
+#main section p {color:  rgba(0, 0, 0, 0.5); font-size: 15px; }
+
+#main  .menu {  margin-top: 200px; text-align: center;  }
+#main  .menu .inner {  }
+
+#main  .menu ul    {   display: flex; justify-content: space-between;  margin-bottom: 200px;margin-top: 48px;  } 
+#main  .menu ul  li {overflow: hidden; width: calc(100% / 3) ; position: relative; }
+#main  .menu ul  li img { width: 100%; }
+#main  .menu li .menu_txt { position: absolute; left: 0; bottom: 0;  background: #ff4713; color: #fff; width: 100%; padding: 30px 0; transform: translateY(300px) ; transition: all 0.5s;  }
+#main  .menu li:hover .menu_txt { transform: translateY(0 ) ;   }
+
+
+#main .franchise { background: url(../images/franchise_bg.png) no-repeat;  }
+#main .f_txt {  background: #fff; width: 640px; text-align: left; padding: 150px 100px;  }
+#main .franchise .inner { display: flex ; justify-content: end;  }
+#main .f_txt h2+p { margin-bottom: 48px; }
+#main .f_txt button { margin-top: 30px; border: 1px solid #ff4713; color: #ff4713; width: 220px; height: 50px;  background: #fff;  font-weight: 600;  }
+
+#main .sns {  margin: 200px 0; text-align: center; }
+
+#main .sns .sns_list { margin-top: 48px; }
+
+#main .sns .sns_list li {  position: relative;  }
+#main .sns .sns_list li img {  width: 100%;  }
+#main .sns .sns_list li  .more {opacity: 0; background: rgba(0, 0, 0, 0.7) url(../images/insta_fill.png) no-repeat center ;  width: 100%; height: 100%; position: absolute; left: 0; top: 0; transition: all 0.5s; font-size: 0 ; }
+#main .sns .sns_list li:hover .more { opacity: 1; }
+
+
+@keyframes news_ani  {
+    0% { transform: rotate(0); }
+    100% { transform: rotate(360deg); }
+}
+
+
+.news::before {display: block; content: " ";  background:  url(../images/circle_txt.png) no-repeat  ; width: 369px; height: 369px; position: absolute; left: -80px; bottom: -80px; animation: news_ani 20s infinite linear; }
+.news {position: relative; background: #f7f6f3;  padding: 150px 0; overflow: hidden; }
+.news .inner { display: flex; gap: 200px; }
+.news .news_list  { width: calc(100% - 500px) ;  }
+.news .news_list li  { background:  url(../images/icon_arrow.png) no-repeat right 50px center; padding-top: 50px; transition: all 0.5s; }
+.news .news_list li:hover { background:  url(../images/icon_arrow.png) no-repeat right  center;   }
+
+
+.news .news_list dt { font-size: 24px; color: #ff4713; margin-bottom: 18px;  }
+.news .news_list dd  { font-size: 14px; color: rgba(0, 0, 0, 0.5); padding-bottom: 50px; border-bottom: #ff4713 1px solid;  }
+
+
+
+
+
+
+
+#footer{ background: #ff4713; padding: 100px 0; color: rgba(255, 255, 255, 0.5); text-align: center; }
+#footer .footer_logo {}
+#footer ul { display: flex; justify-content: center; margin: 20px 0; }
+#footer .copy { margin-top: 30px; }
+
+
+#up a {display: block; position: fixed; right: 50px; bottom: 50px; width: 80px; height: 80px; border-radius: 50%; background: #000 url(../images/gotop.png) no-repeat center  ; color: rgba(0, 0, 0, 0);  }
